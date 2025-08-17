@@ -171,7 +171,7 @@ const Contact = () => {
           {/* Contact Information */}
           <div className="space-y-8">
             {/* Contact Details */}
-            <Card className="border-border">
+            <Card className="border-border card-highlight">
               <CardContent className="p-6 sm:p-8">
                 <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">
                   Contact Information
