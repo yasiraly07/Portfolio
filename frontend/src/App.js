@@ -5,12 +5,27 @@ import Home from "./components/sections/Home";
 import About from "./components/sections/About";
 import Skills from "./components/sections/Skills";
 import Projects from "./components/sections/Projects";
-import Content from "./components/sections/Content";
+import Contact from "./components/sections/Contact";
+import { ThemeProvider } from "./context/ThemeContext";
+import PageTransition from "./components/PageTransition";
 
 function App() {
   const [activeSection, setActiveSection] = useState("Home");
+  const [isLoading, setIsLoading] = useState(false);
+
+  const handleSectionChange = (section) => {
+    setIsLoading(true);
+    setTimeout(() => {
+      setActiveSection(section);
+      setIsLoading(false);
+    }, 300);
+  };
 
   const renderActiveSection = () => {
+    if (isLoading) {
+      return <PageTransition />;
+    }
+
     switch (activeSection) {
       case "Home":
         return <Home />;
@@ -20,27 +35,29 @@ function App() {
         return <Skills />;
       case "Projects":
         return <Projects />;
-      case "Content":
-        return <Content />;
+      case "Contact":
+        return <Contact />;
       default:
         return <Home />;
     }
   };
 
   return (
-    <div className="App">
-      <div className="flex min-h-screen bg-white">
-        <Sidebar 
-          activeSection={activeSection} 
-          setActiveSection={setActiveSection} 
-        />
-        <main className="flex-1 ml-64">
-          <div className="min-h-screen">
-            {renderActiveSection()}
-          </div>
-        </main>
+    <ThemeProvider>
+      <div className="App">
+        <div className="flex min-h-screen bg-background transition-colors duration-300">
+          <Sidebar 
+            activeSection={activeSection} 
+            setActiveSection={handleSectionChange}
+          />
+          <main className="flex-1 ml-64">
+            <div className="min-h-screen">
+              {renderActiveSection()}
+            </div>
+          </main>
+        </div>
       </div>
-    </div>
+    </ThemeProvider>
   );
 }
 
