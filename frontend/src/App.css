@@ -1,37 +1,15 @@
 /* Custom styles for the portfolio */
 
-/* Card shine effect */
-.card-shine {
-  position: relative;
-  overflow: hidden;
+/* Card subtle highlight effect */
+.card-highlight {
+  transition: all 0.3s ease;
+  border: 1px solid hsl(var(--border));
 }
 
-.card-shine::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.1),
-    rgba(255, 255, 255, 0.2),
-    rgba(255, 255, 255, 0.1),
-    transparent
-  );
-  transition: left 0.5s ease-in-out;
-  z-index: 1;
-}
-
-.card-shine:hover::before {
-  left: 100%;
-}
-
-.card-shine > * {
-  position: relative;
-  z-index: 2;
+.card-highlight:hover {
+  background-color: hsl(var(--accent) / 0.3);
+  border-color: hsl(var(--border) / 0.8);
+  box-shadow: 0 8px 25px hsl(var(--foreground) / 0.1);
 }
 
 /* Custom scrollbar for better aesthetics */
