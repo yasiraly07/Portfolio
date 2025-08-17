@@ -78,26 +78,26 @@ const Contact = () => {
   ];
 
   return (
-    <div className="px-12 py-16">
+    <div className="px-4 sm:px-8 lg:px-12 py-16">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
-        <div className="mb-16 text-center">
-          <h1 className="text-6xl font-light text-foreground mb-6 tracking-tight">
+        <div className="mb-16 text-center sm:text-left">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light text-foreground mb-6 tracking-tight">
             Get In Touch
           </h1>
-          <div className="w-24 h-px bg-border mx-auto mb-8"></div>
-          <p className="text-xl text-muted-foreground font-light max-w-3xl mx-auto">
+          <div className="w-24 h-px bg-border mx-auto sm:mx-0 mb-8"></div>
+          <p className="text-lg sm:text-xl text-muted-foreground font-light max-w-3xl mx-auto sm:mx-0">
             Let's collaborate on innovative NLP and AI projects. Whether you have a 
             research idea, need consultation, or want to discuss opportunities, I'd love to hear from you.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Contact Form */}
           <div>
             <Card className="border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-light text-foreground mb-6">
+              <CardContent className="p-6 sm:p-8">
+                <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">
                   Send a Message
                 </h3>
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -172,8 +172,8 @@ const Contact = () => {
           <div className="space-y-8">
             {/* Contact Details */}
             <Card className="border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-light text-foreground mb-6">
+              <CardContent className="p-6 sm:p-8">
+                <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">
                   Contact Information
                 </h3>
                 <div className="space-y-6">
@@ -186,7 +186,7 @@ const Contact = () => {
                         </div>
                         <div>
                           <p className="text-sm text-muted-foreground font-light">{item.label}</p>
-                          <p className="text-foreground font-light">{item.value}</p>
+                          <p className="text-foreground font-light text-sm sm:text-base">{item.value}</p>
                         </div>
                       </div>
                     );
@@ -207,11 +207,11 @@ const Contact = () => {
 
             {/* Social Links */}
             <Card className="border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-light text-foreground mb-6">
+              <CardContent className="p-6 sm:p-8">
+                <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">
                   Connect with Me
                 </h3>
-                <div className="flex space-x-6">
+                <div className="flex flex-wrap gap-4 sm:gap-6">
                   {socialLinks.map((social, index) => {
                     const Icon = social.icon;
                     return (
@@ -233,11 +233,11 @@ const Contact = () => {
 
             {/* Availability */}
             <Card className="border-border">
-              <CardContent className="p-8">
-                <h3 className="text-2xl font-light text-foreground mb-4">
+              <CardContent className="p-6 sm:p-8">
+                <h3 className="text-xl sm:text-2xl font-light text-foreground mb-4">
                   Availability
                 </h3>
-                <p className="text-muted-foreground font-light mb-4">
+                <p className="text-muted-foreground font-light mb-4 text-sm sm:text-base">
                   I'm currently open to new opportunities and collaborations. 
                   Response time is typically within 24 hours.
                 </p>
