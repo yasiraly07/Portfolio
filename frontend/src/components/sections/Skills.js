@@ -62,21 +62,21 @@ const Skills = () => {
 
         {/* Additional Info */}
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
-          <Card className="border-border text-center p-6 sm:p-8 card-shine">
+          <Card className="border-border text-center p-6 sm:p-8 card-highlight">
             <CardContent className="p-0">
               <h3 className="text-2xl sm:text-3xl font-light text-foreground mb-2">50+</h3>
               <p className="text-muted-foreground font-light text-sm sm:text-base">Projects Completed</p>
             </CardContent>
           </Card>
           
-          <Card className="border-border text-center p-6 sm:p-8 card-shine">
+          <Card className="border-border text-center p-6 sm:p-8 card-highlight">
             <CardContent className="p-0">
               <h3 className="text-2xl sm:text-3xl font-light text-foreground mb-2">15+</h3>
               <p className="text-muted-foreground font-light text-sm sm:text-base">Languages Supported</p>
             </CardContent>
           </Card>
           
-          <Card className="border-border text-center p-6 sm:p-8 card-shine">
+          <Card className="border-border text-center p-6 sm:p-8 card-highlight">
             <CardContent className="p-0">
               <h3 className="text-2xl sm:text-3xl font-light text-foreground mb-2">3+</h3>
               <p className="text-muted-foreground font-light text-sm sm:text-base">Years Learning</p>
