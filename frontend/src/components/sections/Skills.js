@@ -24,7 +24,7 @@ const Skills = () => {
           {Object.entries(skillsData).map(([category, data]) => (
             <Card 
               key={category}
-              className="border-border hover:shadow-lg transition-all duration-300 card-shine"
+              className="border-border hover:shadow-lg transition-all duration-300 card-highlight"
             >
               <CardContent className="p-6 sm:p-8">
                 <div className="mb-6">
