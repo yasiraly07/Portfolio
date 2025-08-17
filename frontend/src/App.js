@@ -50,7 +50,7 @@ function App() {
             activeSection={activeSection} 
             setActiveSection={handleSectionChange}
           />
-          <main className="flex-1 ml-64">
+          <main className="flex-1 lg:ml-64">
             <div className="min-h-screen">
               {renderActiveSection()}
             </div>
