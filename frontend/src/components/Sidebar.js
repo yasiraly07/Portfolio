@@ -47,6 +47,20 @@ const Sidebar = ({ activeSection, setActiveSection }) => {
         isMobileMenuOpen ? 'translate-x-0' : '-translate-x-full'
       } lg:translate-x-0`}>
         <div className="flex flex-col h-full">
+          {/* Close button for mobile */}
+          {isMobileMenuOpen && (
+            <div className="flex justify-end p-4 lg:hidden">
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="text-muted-foreground hover:text-foreground"
+              >
+                <X className="w-5 h-5" />
+              </Button>
+            </div>
+          )}
+
           {/* Logo/Name */}
           <div className="p-6 sm:p-8 border-b border-border">
             <div className="flex items-center space-x-3">
