@@ -95,7 +95,7 @@ const Contact = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Contact Form */}
           <div>
-            <Card className="border-border">
+            <Card className="border-border card-highlight">
               <CardContent className="p-6 sm:p-8">
                 <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">
                   Send a Message
