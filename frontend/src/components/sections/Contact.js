@@ -232,7 +232,7 @@ const Contact = () => {
             </Card>
 
             {/* Availability */}
-            <Card className="border-border">
+            <Card className="border-border card-highlight">
               <CardContent className="p-6 sm:p-8">
                 <h3 className="text-xl sm:text-2xl font-light text-foreground mb-4">
                   Availability
