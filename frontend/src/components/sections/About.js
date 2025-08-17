@@ -54,7 +54,7 @@ const About = () => {
 
         {/* Focus Areas */}
         <div className="mb-12">
-          <Card className="border-border hover:shadow-lg transition-all duration-200 card-shine">
+          <Card className="border-border hover:shadow-lg transition-all duration-200 card-highlight">
             <CardContent className="p-6 sm:p-8">
               <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">Areas of Expertise</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
