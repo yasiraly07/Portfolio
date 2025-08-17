@@ -25,7 +25,7 @@ const Projects = () => {
           {projectsData.map((project) => (
             <Card
               key={project.id}
-              className="border-border overflow-hidden hover:shadow-xl transition-all duration-300 group"
+              className="border-border overflow-hidden hover:shadow-xl transition-all duration-300 group card-shine"
             >
               {/* Project Image */}
               <div className="relative overflow-hidden">

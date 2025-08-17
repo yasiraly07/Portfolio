@@ -4,7 +4,7 @@ import { Card, CardContent } from "../ui/card";
 const About = () => {
   return (
     <div className="px-4 sm:px-8 lg:px-12 py-16">
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="mb-16 text-center sm:text-left">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-light text-foreground mb-6 tracking-tight">
@@ -14,21 +14,9 @@ const About = () => {
         </div>
 
         {/* Content Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
-          {/* Profile Picture */}
-          <div className="flex justify-center lg:justify-start">
-            <div className="relative">
-              <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face"
-                alt="Yasir Abbas"
-                className="w-48 h-48 sm:w-56 sm:h-56 lg:w-64 lg:h-64 rounded-full object-cover border-4 border-border shadow-lg"
-              />
-              <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-transparent via-transparent to-white/10"></div>
-            </div>
-          </div>
-
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 lg:gap-16 mb-16">
           {/* Main Bio */}
-          <div className="lg:col-span-2 space-y-6">
+          <div className="lg:col-span-3 space-y-6">
             <p className="text-lg text-muted-foreground font-light leading-relaxed">
               I am a self-taught NLP and Generative AI engineer with a deep passion for 
               building intelligent systems that bridge the gap between human language 
@@ -48,11 +36,25 @@ const About = () => {
               so much, and I believe in giving back through collaboration and knowledge sharing.
             </p>
           </div>
+
+          {/* Profile Picture - Skewed Rectangle */}
+          <div className="lg:col-span-2 flex justify-center lg:justify-end">
+            <div className="relative">
+              <div className="relative overflow-hidden rounded-lg shadow-xl transform rotate-3 hover:rotate-0 transition-transform duration-300">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=400&fit=crop&crop=face"
+                  alt="Yasir Abbas"
+                  className="w-64 h-80 sm:w-72 sm:h-96 object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-transparent to-white/10"></div>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Focus Areas */}
-        <div className="mt-16">
-          <Card className="border-border hover:shadow-lg transition-shadow duration-200">
+        <div className="mb-12">
+          <Card className="border-border hover:shadow-lg transition-all duration-200 card-shine">
             <CardContent className="p-6 sm:p-8">
               <h3 className="text-xl sm:text-2xl font-light text-foreground mb-6">Areas of Expertise</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
@@ -69,24 +71,8 @@ const About = () => {
           </Card>
         </div>
 
-        {/* Learning Journey */}
-        <div className="mt-12">
-          <Card className="border-border hover:shadow-lg transition-shadow duration-200">
-            <CardContent className="p-6 sm:p-8">
-              <h3 className="text-xl sm:text-2xl font-light text-foreground mb-4">Self-Taught Journey</h3>
-              <p className="text-muted-foreground font-light leading-relaxed">
-                My path into NLP and AI has been entirely self-directed, driven by passion and 
-                continuous learning. Through online courses, research papers, hands-on projects, 
-                and community engagement, I've built expertise that rivals traditional academic paths. 
-                This self-taught background gives me a unique perspective on practical problem-solving 
-                and real-world application of AI technologies.
-              </p>
-            </CardContent>
-          </Card>
-        </div>
-
         {/* Philosophy */}
-        <div className="mt-12 p-6 sm:p-8 bg-accent rounded-lg">
+        <div className="p-6 sm:p-8 bg-accent rounded-lg">
           <h3 className="text-xl sm:text-2xl font-light text-foreground mb-4">Philosophy</h3>
           <p className="text-lg text-muted-foreground font-light leading-relaxed italic">
             "The best AI systems are those that augment human creativity and intelligence, 
